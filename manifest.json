@@ -1,0 +1,27 @@
+{
+  "name": "シュウジカンワリ｜今週の大きな時間割（変更つき）",
+  "short_name": "シュウジカンワリ",
+  "description": "いつもの時間割（月〜金×最大7時間、教科・先生・教室）と、教科ごとの持ち物（体育→体操服、美術→絵の具…）を一度入れておきます。日ごとの変更：時間を入れかえる／別の教科にする／行事（○○集会・避難訓練）／短縮（5時間まで）／休み（祝日・行事",
+  "id": "/shuu-jikanwari/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#2563eb",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
